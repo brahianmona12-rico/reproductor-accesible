@@ -1,0 +1,250 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- ===================================================== -->
+  <!-- 🚀 FORZAR .NET 8 -->
+  <!-- ===================================================== -->
+
+  <PropertyGroup>
+
+    <!-- ========================================= -->
+    <!-- 🖥️ APP WINDOWS -->
+    <!-- ========================================= -->
+
+    <OutputType>WinExe</OutputType>
+
+    <!-- ========================================= -->
+    <!-- 🚀 FORZAR NET 8 -->
+    <!-- ========================================= -->
+
+    <TargetFramework>net8.0-windows</TargetFramework>
+
+    <TargetLatestRuntimePatch>true</TargetLatestRuntimePatch>
+
+    <RollForward>Disable</RollForward>
+
+    <RuntimeFrameworkVersion>8.0.8</RuntimeFrameworkVersion>
+
+    <!-- ========================================= -->
+    <!-- 🖥️ WINFORMS -->
+    <!-- ========================================= -->
+
+    <UseWindowsForms>true</UseWindowsForms>
+
+    <UseWPF>false</UseWPF>
+
+    <!-- ========================================= -->
+    <!-- 🚀 GENERAL -->
+    <!-- ========================================= -->
+
+    <Nullable>enable</Nullable>
+
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <!-- ========================================= -->
+    <!-- 🖥️ DPI -->
+    <!-- ========================================= -->
+
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+
+    <!-- ========================================= -->
+    <!-- 🚀 CPU -->
+    <!-- ========================================= -->
+
+    <Platforms>x64</Platforms>
+
+    <PlatformTarget>x64</PlatformTarget>
+
+    <Prefer32Bit>false</Prefer32Bit>
+
+    <!-- ========================================= -->
+    <!-- 🚀 COMPILADOR -->
+    <!-- ========================================= -->
+
+    <Optimize>true</Optimize>
+
+    <Deterministic>true</Deterministic>
+
+    <TieredCompilation>true</TieredCompilation>
+
+    <TieredPGO>true</TieredPGO>
+
+    <!-- ========================================= -->
+    <!-- 🚀 READYTORUN -->
+    <!-- ========================================= -->
+
+    <ReadyToRun>true</ReadyToRun>
+
+    <PublishReadyToRun>true</PublishReadyToRun>
+
+    <PublishReadyToRunComposite>true</PublishReadyToRunComposite>
+
+    <!-- ========================================= -->
+    <!-- 🚀 NATIVE -->
+    <!-- ========================================= -->
+
+    <PublishAot>false</PublishAot>
+
+    <!-- ========================================= -->
+    <!-- ⚠️ IMPORTANTE -->
+    <!-- Native AOT puede romper VLC -->
+    <!-- ========================================= -->
+
+    <StripSymbols>true</StripSymbols>
+
+    <InvariantGlobalization>true</InvariantGlobalization>
+
+    <!-- ========================================= -->
+    <!-- 🚀 GC -->
+    <!-- ========================================= -->
+
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+
+    <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+
+    <RetainVMGarbageCollection>false</RetainVMGarbageCollection>
+
+    <!-- ========================================= -->
+    <!-- 🚀 THREADS -->
+    <!-- ========================================= -->
+
+    <ThreadPoolMinThreads>32</ThreadPoolMinThreads>
+
+    <ThreadPoolMaxThreads>32767</ThreadPoolMaxThreads>
+
+    <UseWindowsThreadPool>true</UseWindowsThreadPool>
+
+    <!-- ========================================= -->
+    <!-- 🚀 SIMD -->
+    <!-- ========================================= -->
+
+    <EnableAVX2>true</EnableAVX2>
+
+    <!-- ========================================= -->
+    <!-- 🚀 DEBUG -->
+    <!-- ========================================= -->
+
+    <DebugType>none</DebugType>
+
+    <DebugSymbols>false</DebugSymbols>
+
+    <!-- ========================================= -->
+    <!-- 🚀 SINGLE FILE -->
+    <!-- ========================================= -->
+
+    <PublishSingleFile>false</PublishSingleFile>
+
+    <!-- ========================================= -->
+    <!-- 🚀 TRIM -->
+    <!-- ========================================= -->
+
+    <PublishTrimmed>false</PublishTrimmed>
+
+    <!-- ========================================= -->
+    <!-- 🚀 RUNTIME -->
+    <!-- ========================================= -->
+
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+
+    <SelfContained>true</SelfContained>
+
+    <!-- ========================================= -->
+    <!-- 🚀 ENSAMBLADO -->
+    <!-- ========================================= -->
+
+    <AssemblyName>VocesDelCorazonPlayer</AssemblyName>
+
+    <RootNamespace>VocesDelCorazonPlayer</RootNamespace>
+
+  </PropertyGroup>
+
+  <!-- ===================================================== -->
+  <!-- 📦 PAQUETES -->
+  <!-- ===================================================== -->
+
+  <ItemGroup>
+
+    <!-- ========================================= -->
+    <!-- 🎛️ MVVM -->
+    <!-- ========================================= -->
+
+    <PackageReference
+      Include="CommunityToolkit.Mvvm"
+      Version="8.4.2"
+    />
+
+    <!-- ========================================= -->
+    <!-- 🎥 VLC -->
+    <!-- ========================================= -->
+
+    <PackageReference
+      Include="LibVLCSharp.WinForms"
+      Version="3.9.7.1"
+    />
+
+    <PackageReference
+      Include="VideoLAN.LibVLC.Windows"
+      Version="3.0.23.1"
+    />
+
+    <!-- ========================================= -->
+    <!-- 🔊 BASS -->
+    <!-- ========================================= -->
+
+    <PackageReference
+      Include="ManagedBass"
+      Version="3.1.1"
+    />
+
+    <PackageReference
+      Include="ManagedBass.Fx"
+      Version="3.1.1"
+    />
+
+    <!-- ========================================= -->
+    <!-- 📡 JSON -->
+    <!-- ========================================= -->
+
+    <PackageReference
+      Include="Newtonsoft.Json"
+      Version="13.0.4"
+    />
+
+    <!-- ========================================= -->
+    <!-- 🗣️ VOZ -->
+    <!-- ========================================= -->
+
+    <PackageReference
+      Include="System.Speech"
+      Version="10.0.8"
+    />
+
+    <!-- ========================================= -->
+    <!-- 🌍 YOUTUBE -->
+    <!-- ========================================= -->
+
+    <PackageReference
+      Include="YoutubeDLSharp"
+      Version="1.2.0"
+    />
+
+  </ItemGroup>
+
+  <!-- ===================================================== -->
+  <!-- 🚀 RELEASE -->
+  <!-- ===================================================== -->
+
+  <PropertyGroup Condition="'$(Configuration)'=='Release'">
+
+    <Optimize>true</Optimize>
+
+    <DebugType>none</DebugType>
+
+    <DebugSymbols>false</DebugSymbols>
+
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+
+  </PropertyGroup>
+
+</Project>
